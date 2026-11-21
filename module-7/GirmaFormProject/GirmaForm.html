@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="GirmaStyle.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Information Form</h1>
+
+        <div class="instructions">
+            <p>
+                Please complete all required fields marked with an asterisk (*)
+                and then click the Submit Form button.
+            </p>
+        </div>
+
+        <form action="GirmaResponse.php" method="post">
+
+            <!-- Full Name -->
+            <label for="fullName">
+                Full Name <span class="required">*</span>
+            </label>
+            <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                required>
+
+            <!-- Age -->
+            <label for="age">
+                Age <span class="required">*</span>
+            </label>
+            <input
+                type="number"
+                id="age"
+                name="age"
+                min="1"
+                max="120"
+                placeholder="Enter your age"
+                required>
+
+            <!-- Email -->
+            <label for="email">
+                Email Address <span class="required">*</span>
+            </label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                required>
+
+            <!-- Birth Date -->
+            <label for="birthDate">
+                Birth Date <span class="required">*</span>
+            </label>
+            <input
+                type="date"
+                id="birthDate"
+                name="birthDate"
+                required>
+
+            <!-- GPA -->
+            <label for="gpa">
+                GPA <span class="required">*</span>
+            </label>
+            <input
+                type="number"
+                id="gpa"
+                name="gpa"
+                min="0.00"
+                max="4.00"
+                step="0.01"
+                placeholder="Enter your GPA"
+                required>
+
+            <!-- Major -->
+            <label for="major">
+                Major <span class="required">*</span>
+            </label>
+            <input
+                type="text"
+                id="major"
+                name="major"
+                placeholder="Enter your major"
+                required>
+
+            <!-- Enrollment Status -->
+            <label for="fulltime">
+                Enrollment Status <span class="required">*</span>
+            </label>
+
+            <select
+                id="fulltime"
+                name="fulltime"
+                required>
+
+                <option value="">Select Status</option>
+                <option value="Full-Time">Full-Time</option>
+                <option value="Part-Time">Part-Time</option>
+
+            </select>
+
+            <!-- Submit Button -->
+            <input
+                type="submit"
+                value="Submit Form"
+                class="submit-btn">
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

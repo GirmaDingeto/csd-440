@@ -1,0 +1,210 @@
+/*
+=========================================================
+Name: Girma Dingeto
+Course: CSD440-300O Server-Side Scripting (2271-DD)
+Assignment:Module 7.2 PHP CGI Form Processing
+Date:11/21/2026
+
+Purpose:
+This external style sheet provides formatting for
+the HTML form and PHP response pages.
+
+References:
+1. https://developer.mozilla.org/en-US/docs/Web/CSS
+2. https://www.w3schools.com/css/
+3. https://css-tricks.com/
+
+=========================================================
+*/
+
+/* =====================================================
+   PAGE STYLING
+===================================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 40px;
+    padding: 0;
+    color: #333333;
+}
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+h1 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 20px;
+}
+
+/* =====================================================
+   INSTRUCTIONS SECTION
+===================================================== */
+
+.instructions {
+    background-color: #eef4ff;
+    border-left: 5px solid navy;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* =====================================================
+   LABEL STYLING
+===================================================== */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* =====================================================
+   INPUT FIELDS AND DROP-DOWN LISTS
+===================================================== */
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* =====================================================
+   INPUT FOCUS EFFECT
+===================================================== */
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: navy;
+    box-shadow: 0 0 5px rgba(0, 0, 128, 0.4);
+}
+
+/* =====================================================
+   REQUIRED FIELD ASTERISK
+===================================================== */
+
+.required {
+    color: red;
+}
+
+/* =====================================================
+   SUBMIT BUTTON
+===================================================== */
+
+.submit-btn {
+    width: 100%;
+    background-color: navy;
+    color: white;
+    padding: 12px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: darkblue;
+}
+
+/* =====================================================
+   SUCCESS AND ERROR MESSAGES
+===================================================== */
+
+.success {
+    color: green;
+    text-align: center;
+}
+
+.error {
+    color: red;
+}
+
+/* =====================================================
+   TABLE STYLING FOR RESPONSE PAGE
+===================================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: navy;
+    color: white;
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: navy;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* =====================================================
+   ERROR LIST
+===================================================== */
+
+ul {
+    color: red;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* =====================================================
+   FOOTER (OPTIONAL)
+===================================================== */
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #666666;
+    font-size: 12px;
+}
